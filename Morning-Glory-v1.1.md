@@ -1,6 +1,6 @@
 # Features
 
-[[images/Morning-Glory-v1.1/Motor%20Connector.png | width=400px ]]
+[[images/Morning-Glory-v1.1/Motor%20Connector.png | width=400px]]
 
 ### 10 Pin Connector
 
@@ -17,8 +17,8 @@
 ### Issue Fixes
 
 1. Motor wiring rearranged. The following images shows the new configuration
- 
-    [[images/Morning-Glory-v1.1/Motor%20Connector.png | width=400px ]]
+
+   [[images/Morning-Glory-v1.1/Motor%20Connector.png | width=400px]]
 
 2. 10kΩ pull up resistors added to the __SCL__ and __SDA__ input lines
 
