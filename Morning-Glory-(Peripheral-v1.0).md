@@ -83,7 +83,7 @@ And the morning glory board
 
 [[images/Bootloader Morning Glory Wiring.jpg | width=600px]]
 
-# 5 Pin JXT Connectors
+# 5 Pin JXT-HX Connectors
 
 The 5 pin JXT connectors are used for connecting the flower controller to the flower peripheral and also connecting
 multiple flower peripherals together. The two connectors on the chip are both connected to each other so function
