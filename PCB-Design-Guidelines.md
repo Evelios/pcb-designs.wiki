@@ -1,9 +1,35 @@
+# I2C Wiring Configuration
+
+In general, the wiring must be chosen so that crosstalk and interference to/from the bus
+lines is minimized. The bus lines are most susceptible to crosstalk and interference at the
+HIGH level because of the relatively high impedance of the pull-up devices.
+If the length of the bus lines on a PCB or ribbon cable exceeds 10 cm and includes the
+VDD and VSS lines, the wiring pattern should be:
+```
+SDA ________________________
+VDD ________________________
+VSS ________________________
+SCL ________________________
+```
+If only the VSS line is included, the wiring pattern should be:
+```
+SDA ________________________
+VSS ________________________
+SCL ________________________
+```
+These wiring patterns also result in identical capacitive loads for the SDA and SCL lines.
+If a PCB with a VSS and/or VDD layer is used, the VSS and VDD lines can be omitted.
+If the bus lines are twisted-pairs, each bus line must be twisted with a VSS return.
+Alternatively, the SCL line can be twisted with a VSS return, and the SDA line twisted with
+a VDD return. In the latter case, capacitors must be used to decouple the VDD line to the
+VSS line at both ends of the twisted pairs.
+If the bus lines are shielded (shield connected to VSS), interference is minimized.
+However, the shielded cable must have low capacitive coupling between the SDA and
+SCL lines to minimize crosstalk.
+
 # Connector Choices
 
 Many of the connectors used in this board are JST connectors. For a full table of specs for connectors you can check out this [wiki page on JST connector types](https://en.wikipedia.org/wiki/JST_connector).
-
-
-
 
 # TMC2130 Considerations
 Taken from [page 94 of the TMC2130 Data Sheet](https://www.trinamic.com/fileadmin/assets/Products/ICs_Documents/TMC2130_datasheet.pdf)
