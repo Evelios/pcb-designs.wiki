@@ -1,7 +1,7 @@
 # Board Designs
 
-* [Morning Glory v1.0](./Morning-Glory)
-* [Morning Glory v1.1](./Morning-Glory)
+* [Morning Glory v1.0](./Morning-Glory-v1.0)
+* [Morning Glory v1.1](./Morning-Glory-v1.1)
 
 # Helpful Links
 
