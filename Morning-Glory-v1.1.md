@@ -93,7 +93,7 @@ The 5 pin connector is a JST PH connector which has a 2mm pin spacing (pitch) in
 
 This 5 pin connector is the input connector to the flower and provides the power and I2C communication channels.
 
-[[images/5-pin-connector | width=600px]]
+[[images/Morning-Glory-v1.1/5-pin-connector.jpg | width=600px]]
 
 | 1   | 2   | 3   | 4   | 5   |
 |-----|-----|-----|-----|-----|
