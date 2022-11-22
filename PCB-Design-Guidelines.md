@@ -1,10 +1,12 @@
 # I2C Wiring Configuration
 
+* [How to make a reliable I2C bus](https://github.com/Koepel/How-to-use-the-Arduino-Wire-library/wiki/How-to-make-a-reliable-I2C-bus)
+
 In general, the wiring must be chosen so that crosstalk and interference to/from the bus
 lines is minimized. The bus lines are most susceptible to crosstalk and interference at the
 HIGH level because of the relatively high impedance of the pull-up devices.
 If the length of the bus lines on a PCB or ribbon cable exceeds 10 cm and includes the
-VDD and VSS lines, the wiring pattern should be:
+VDD (Ground) and VSS (Voltage Source) lines, the wiring pattern should be:
 ```
 SDA ________________________
 VDD ________________________

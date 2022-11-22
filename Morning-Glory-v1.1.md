@@ -1,6 +1,6 @@
 # Features
 
-[[images/Morning-Glory-v1.1/PCB Preview.png | width=400px]]
+[[images/Morning-Glory-v1.1/overview.png | width=400px]]
 
 ### 10 Pin Connector
 
@@ -34,7 +34,7 @@ This is how you connect the serial flashing device used to upload code to the fl
 of the input connector, the __black__ wire is on the __left__ (in this picture) which is the side closest to the trim
 pot and dip switch.
 
-[[images/Serial input.jpg | width=600px]]
+[[images/Morning-Glory-v1.1/serial-flashing.jpg | width=600px]]
 
 ## Uploading bootloader
 
@@ -60,7 +60,7 @@ is [this article from sparkfun](https://learn.sparkfun.com/tutorials/installing-
 
 3. Wire up the arduino to the Morning Glory board
 
-   [[images/Bootloader Wiring.jpg | width=600px]]
+   [[images/Morning-Glory-v1.1/bootloading.jpg | width=600px]]
 
 4. Under the __Tools__ menu set up the configuration to install the bootloader
    1. Set the __Board__ to __ATmega328__
