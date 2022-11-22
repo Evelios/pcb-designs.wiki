@@ -1,6 +1,6 @@
 # Features
 
-[[images/Morning-Glory-v1.1/overview.png | width=400px]]
+[[images/Morning-Glory-v1.1/overview.jpg | width=400px]]
 
 ### 10 Pin Connector
 
