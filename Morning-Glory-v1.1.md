@@ -93,7 +93,7 @@ The 5 pin connector is a JST PH connector which has a 2mm pin spacing (pitch) in
 
 This 5 pin connector is the input connector to the flower and provides the power and I2C communication channels.
 
-[[images/5 Pin JXT.jpg | width=600px]]
+[[images/5-pin-connector | width=600px]]
 
 | 1   | 2   | 3   | 4   | 5   |
 |-----|-----|-----|-----|-----|
@@ -109,15 +109,16 @@ distance.
 
 ### Motor Connector
 
+The motor connector uses a 4 pin JST-PH (board side) to a 6 pin JST-PH connector that connects to the motor.
+
+[[images/Morning-Glory-v1.1/4-pin-motor-connector.jpg | width=400px]]
 
 
 ### Dip Switch / 7 Pin Connector
 
 # Change Log
 
-## Schematic Changes
-
-### Issue Fixes
+## Issue Fixes
 
 1. Motor wiring rearranged. The following images shows the new configuration
 
@@ -125,7 +126,7 @@ distance.
 
 2. 10kΩ pull up resistors added to the __SCL__ and __SDA__ input lines
 
-### Changes
+## Changes
 
 1. __12v Power indicator__ removed
 2. __5v Power Indicator__ light color changed to green
@@ -135,5 +136,3 @@ distance.
 5. JST-XH Connectors change orientation to horizontal connectors
 6. Test pads grouped together
 7. Reset switch and indicator lights moved near 5 Pin JST-XH input connector
-
-## PCB Layout Changes
